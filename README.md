@@ -1,23 +1,21 @@
-# Luiz Henrique Scotta (LHS)
-> Código claro. Problema resolvido.
+# Luiz Henrique Scotta
 
-🧠 matemática • ☕ café • 🙏 fé
+**Diretor de Tecnologia na [Siatech](https://www.siatechbrasil.com.br/) · Desenvolvedor full stack**
 
----
+Desenvolvo software para o setor de navegação. Na Siatech, lidero a evolução de sistemas que ajudam empresas a acompanhar solicitações de AFRMM, o Adicional ao Frete para Renovação da Marinha Mercante.
 
-## Olá, sou o Luiz Scotta!  
-Cristão e amante de café, vim da Engenharia movido pela paixão por matemática. No primeiro contato com programação, mudei o rumo dos estudos para ciências da computação, onde busquei conhecimento em todas as etapas do desenvolvimento.
+Meu trabalho vai da integração de dados à interface que a equipe usa no dia a dia. Também cuido da segurança da informação e da documentação dos processos.
 
-saiba mais sobre mim -> https://www.luizscotta.com.br/
----
+## Projetos em destaque
 
-## Vamos conversar?
-**Email:** luizhgscotta@gmail.com 
-**LinkedIn:** https://www.linkedin.com/in/luiz-scotta-450572213/  
+| Projeto | O que faz |
+| --- | --- |
+| [newsGPT](https://github.com/luizHScotta/newsGPT) | Coleta notícias sobre IA, identifica duplicatas e envia um resumo diário por e-mail. O projeto em Python separa a coleta do envio. |
+| [Harp.ia](https://github.com/luizHScotta/Harpia) | Projeto em equipe para o NASA Space Apps Challenge que explora o uso de dados de satélite para analisar riscos de alagamento nas baixadas de Belém. |
+| [Portfólio](https://github.com/luizHScotta/portfolio-luizscotta) | Site pessoal com integração à API do GitHub, navegação por teclado e suporte a temas claro e escuro. |
 
+## Sobre mim
 
-<details>
-  <summary>Estatísticas do GitHub</summary>
-  <img src="https://github-readme-stats.vercel.app/api?username=luizHScotta&show_icons=true&theme=transparent&hide_title=true&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luizHScotta&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
-</details>
+Comecei na Engenharia pelo gosto pela matemática. Quando descobri a programação, mudei de rumo e fui estudar Ciência da Computação.
+
+[Site pessoal](https://www.luizscotta.com.br/) · [LinkedIn](https://www.linkedin.com/in/luiz-scotta-450572213/) · [E-mail](mailto:luizhgscotta@gmail.com)
